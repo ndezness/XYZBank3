@@ -1,0 +1,6 @@
+
+Type: Deposit | Amount: $2000.000000
+Type: Withdraw | Amount: $2000.000000
+Type: Deposit | Amount: $5000.000000
+Type: Withdraw | Amount: $1000.000000
+Type: Deposit | Amount: $209.999995
